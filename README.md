@@ -83,7 +83,7 @@ The chatbot will respond with relevant information or guide you on how to use it
 ## 💖 Features
 - **Real-time Conversation**: Engage in dynamic, real-time chats with the bot.
 - **Information Retrieval**: Access details on famous GitHub users, scientists, and more.
-- **Modern UI**: Enjoy a dark-themed, responsive interface with smooth animations and glassmorphism effects.
+- **Modern UI**: Enjoy a light-themed, responsive interface with smooth animations and glassmorphism effects.
 - **Integrated Editor**: Use the built-in code editor for input, with a merged send button for a seamless experience.
 ---
 ## Screenshots
